@@ -3,6 +3,7 @@
 Esta e outras páginas estão em desenvolvimento.
 
 # Documentação
+WIP
 
 # Tutoriais
 Inpirada na missão do projeto QuizMania de promover conhecimentos de forma interativa e engajadora, esta Wiki se apresenta como uma ferramenta consolidadora do aprendizado de conceitos de Engenharia de Software através da elaboração de tutoriais sobre as tecnologias utilizadas no desenvolvimento da aplicação:
