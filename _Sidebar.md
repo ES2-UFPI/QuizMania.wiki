@@ -1,4 +1,4 @@
-Custom side-bar test
+Custom sidebar test
 
 - Test1
 - Test2
