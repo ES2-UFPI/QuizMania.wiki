@@ -4,7 +4,7 @@ Expo é uma framework e uma plataforma para aplicações React Native. É um con
 Os tutoriais deste módulo estão divididos em 3 partes: 
 1) **Setup**: instalação do framework e ferramentas adicionais; 
 2) **Criando um app**: como partir de um template criar um app;
-3) **Iniciando o servidor Expo e teste no dispositivo móvel**: como ver em tempo real o código que está sendo desenvolvido na plataforma mobile
+3) **Iniciando o servidor Expo, testando no dispositivo móvel e persistindo dados localmente**: como ver em tempo real o código que está sendo desenvolvido na plataforma mobile
 4) **Realizando requisições para uma API Rest**: como realizar acessos a endpoint de uma API Rest através do aplicativo;
 
 # Setup
