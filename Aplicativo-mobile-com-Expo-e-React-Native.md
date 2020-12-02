@@ -49,7 +49,7 @@ O resultado esperado é que apareça uma mensagem dizendo que você não está l
 ## Criando nosso primeiro projeto
 1) Para criar um novo projeto, digite o seguinte comando no seu terminal:
 
-`expo init 'nome_do_projeto'`
+`expo init nome_do_projeto`
 
 2) Selecione o template que você irá utilizar (Recomendamos o blank)
 3) Aguarde o download e a instalação das dependências do projeto
@@ -68,3 +68,21 @@ O resultado esperado é que apareça uma mensagem dizendo que você não está l
 * Tunnel: Faz uma conexão entre o servidor Expo e o dispositivo móvel através da internet
 * Lan: Faz uma conexão entre o servidor Expo e o dispositivo móvel através de uma rede local
 * Local: Faz uma conexão entre o servidor Expo e o dispositivo móvel através de uma conexão USB
+
+3) Faça o download do aplicativo Expo na [App Store](https://apps.apple.com/br/app/expo-client/id982107779) ou na [Google Play Store](https://play.google.com/store/apps/details?id=host.exp.exponent&hl=pt_BR&gl=US)
+
+4) Abra o aplicativo e clique em 'Scan QRCode'
+5) Escaneie o QRCode que estará aparecendo no seu navegador
+6) Aguarde enquanto o Expo faz o build e o download do seu código JavaScript
+7) Pronto. Nesse momento qualquer mudança feita no seu código, será refletida de forma quase instantânea no seu dispositivo
+
+## Persistindo dados localmente
+1) Instale a dependência 'react-native-async-storage' através do seguinte comando:
+
+`expo install @react-native-async-storage/async-storage`
+
+2) Realize a importação do AsyncStorage no seu código através da seguinte forma:
+
+```javascript
+import AsyncStorage from '@react-native-async-storage/async-storage';
+```
