@@ -26,6 +26,19 @@ O módulo Azure não será necessário nessa primeira parte do tutorial, mas ser
 ## .NET 5.0 SDK
 Precisaremos, também, instalar a versão 5.0 da SDK .NET e do ASP.NET Core Runtime, ambos disponíveis [aqui](https://dotnet.microsoft.com/download/dotnet/5.0), para todos os sistemas operacionais suportados.
 
+Em máquinas Windows, para rodar um servidor localmente, é necessário verificar se o Serviço de Informação da Internet está habilitado no menu "Recursos do Windows" (Windows 10):
+
+![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/ativar-iis.png)
+
+Veja [aqui](https://teckangaroo.com/enable-iis-windows-10/) mais detalhes sobre como ativar o IIS no Windows 10.
+
+## Postman
+Para testar a nossa API enviando requisições HTTP, utilizaremos a ferramenta Postman. Qualquer outra ferramenta de envio de requisições poderá ser usada, sem ser necessária nenhuma alteração no projeto em si.
+
+Versões para todos os sistemas operacionais suportados podem ser baixadas [aqui](https://www.postman.com/downloads/). O mesmo link também dá acesso à versão Web da ferramenta, sem ser necessária nenhuma instalação. Para criar um request a partir do Workspace na versão Web, por exemplo, basta clicar em "Create a Request" na barra lateral direita:
+
+![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/postman-create-request.png)
+
 # Criando uma API Web
 Parte 2
 
