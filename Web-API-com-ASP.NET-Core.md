@@ -147,3 +147,34 @@ Atualizando a página do navegador, podemos agora observar o novo item na DB:
 Com todas as ferramentas em mãos é hora de testar uma persistência em um banco de dados. Para tal foi utilizado o banco de dados SQL da Azure que é hospedado na nuvem, sua criação não exige instalação, apenas a criação de uma conta. Mais detalhes estão disponíveis [aqui](https://docs.microsoft.com/pt-br/azure/azure-sql/database/single-database-create-quickstart?tabs=azure-portal).
 
 A maneira de se criar e fazer uso de uma conexão com esse banco de dados através de uma API é especificado nesse [vídeo](https://www.youtube.com/watch?v=Jbs15qy4TYk&feature=youtu.be), esse exemplo segue o modelo dos exemplos anteriores e difere apenas na persistência e uso da ferramenta [Visual Code Studio](https://code.visualstudio.com), sendo que a última diferença é completamente opcional pois tudo que é realizado nela pode ser facilmente realizado através do Visual Studio.
+
+## Recursos utilizados
+Como ilustrado no vídeo, o layout de uma connection string é o seguinte:
+
+```json
+"CommanderConnectionAzure": "Server=dbservermain.database.windows.net;
+                             Database=BD; User ID=log; Password=pass;
+                             Trusted_Connection=False; Encrypt=True;" 
+```
+
+Os comandos necessários e que foram vistos durante o vídeo são detalhados a seguir:
+
+- Para a instalação da Entity Framework que permite a manipulação do banco de dados: 
+ 
+  `dotnet add package Microsoft.EntityFrameworkCore`
+
+- Para a instalação da migração automática: 
+ 
+  `dotnet tool install --global dotnet-ef`
+
+- Para que a migração seja realizada: 
+
+  `dotnet ef migrations add InitialMigration`
+ 
+  `dotnet ef database update`
+
+- Pacotes referentes ao banco de dados da Azure:
+ 
+  `dotnet add package Microsoft.NET.Sdk.Functions`
+ 
+  `dotnet add package Microsoft.Azure.Functions.Extensions`
