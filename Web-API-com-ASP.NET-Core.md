@@ -1,5 +1,7 @@
 # Introdução
-ASP.NET é um framework para desenvolvimento de aplicações Web na plataforma .NET.ASP.NET Core, por sua vez, é a versão _open-source_ do ASP.NET, compatível não só com o sistema operacional Windows (como as primeiras versões do ASP.NET), mas também com Linux e macOS.
+ASP.NET é um framework para desenvolvimento de aplicações Web na plataforma .NET.
+
+ASP.NET Core, por sua vez, é a versão _open-source_ do ASP.NET, compatível não só com o sistema operacional Windows (como as primeiras versões do ASP.NET), mas também com Linux e macOS.
 
 Utilizaremos o framework ASP.NET Core, versão 5.0, para desenvolvimento de uma REST API Web que interligará o aplicativo mobile e uma base de dados SQL, para persistência de dados. O diagrama abaixo mostra o design básico a ser seguido no desenvolvimento deste módulo da aplicação:
 
