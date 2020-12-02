@@ -10,9 +10,9 @@ Os tutoriais deste módulo estão divididos em 3 partes:
 Para iniciar a configuração, devemos instalar a versão mais atual do NodeJS na nossa máquina. Abaixo temos os passos para realizar essa instalação de acordo com seu sistema operacional.
 
 ## Windows
-### Acesse o site do NodeJS ![](https://nodejs.org/)
-### Faça o download da versão LTS(mais estável)
-### Instale na sua máquina
+1) Acesse o site do NodeJS ![](https://nodejs.org/)
+2) Faça o download da versão LTS(mais estável)
+3) Instale na sua máquina
 ## Linux
 
 # Criando uma API Web
