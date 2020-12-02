@@ -50,9 +50,28 @@ Crie uma nova aplicação **API Web do ASP.NET Core**, não é necessário confi
 
 ![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/web-new-application.png)
 
-## Testando o template
+O template criado traz um exemplo de banco de dados de previsão do tempo.
+
+Para testar, precisamos apenas Executar a solução. Após aceitar os certificados (na primeira execução) o servidor IIS Express será inicializado e uma aba do navegador será aberta com a interface do [Swagger](https://docs.microsoft.com/en-us/aspnet/core/tutorials/web-api-help-pages-using-swagger?view=aspnetcore-5.0), uma ferramenta para gerar documentação e descrever REST APIs.
 
 ## Adicionando um Model
+Para testar as funcionalidades básicas de uma API REST, criaremos um exemplo de integração com um bando da dados de notas de alunos.
+
+Inicialmente, devemos atualizar a URL da nossa API no aquivo `Properties/launchSettings.json`, substituindo a `launchURL` por alguma da nossa escolha. Neste exemplo, utilizaremos a URL `api/Notas`.
+
+Para adicionar um novo modelo de dados, criaremos uma nova classe `Nota` em uma nova pasta `Models` no projeto (o arquivo pode ser criado em outro diretório, mas esta é uma convensão utilizada), contendo um identificador único, o nome do aluno e o valor da nota:
+```cs
+namespace Notas.Models
+{
+    public class Nota
+    {
+        public long Id { get; set; }
+        public string Nome { get; set; }
+        public float NotaValue { get; set; }
+    }
+}
+```
+ 
 
 ## In-Memory Database
 Nesta primeira etapa de desenvolvimento da API, utilizaremos um módulo do Entity Framework Core (parte do ASP.NET Core) que permite a criação de uma banco de dados em memória, não persistido. Isso nos permitirá facilmente testar as funcionalidades da API sem precisar realizar a conexão a um banco de dados remoto.
@@ -62,6 +81,7 @@ Para instalar o módulo no Visual Studio 2019, basta ir no menu **Ferramentas > 
 ![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/entityframework-inmemory.png)
 
 ## Registrando um DB Context
+
 
 ## Adicionando um Controller com Scaffolding
 
