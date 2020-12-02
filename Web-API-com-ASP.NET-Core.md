@@ -3,13 +3,13 @@ ASP.NET é um framework para desenvolvimento de aplicações Web na plataforma .
 
 ASP.NET Core, por sua vez, é a versão _open-source_ do ASP.NET, compatível não só com o sistema operacional Windows (como as primeiras versões do ASP.NET), mas também com Linux e macOS.
 
-Utilizaremos o framework ASP.NET Core, versão 5.0, para desenvolvimento de uma REST API Web que interligará o aplicativo mobile e uma base de dados SQL, para persistência de dados. O diagrama abaixo mostra o design básico a ser seguido no desenvolvimento deste módulo da aplicação:
+Utilizaremos o framework ASP.NET Core versão 5.0 para desenvolvimento de uma REST API Web que interligará o aplicativo mobile e uma base de dados SQL, para persistência de dados. O diagrama abaixo mostra o design básico a ser seguido no desenvolvimento deste módulo da aplicação:
 
 ![](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api/_static/architecture.png?view=aspnetcore-5.0)
 
 Os tutoriais deste módulo estão divididos em 3 partes: 
 1) **Setup**: instalação do framework e ferramentas adicionais; 
-2) **Criando uma Web API**: como partir de um template e criar um novo modelo de dados; e 
+2) **Criando uma API Web**: como partir de um template e criar um novo modelo de dados; e 
 3) **Conexão com Banco de Dados**: como conectar a API a um banco de dados SQL remoto.
 
 # Setup
@@ -41,7 +41,15 @@ Versões para todos os sistemas operacionais suportados podem ser baixadas [aqui
 ![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/postman-create-request.png)
 
 # Criando uma API Web
-Parte 2
+
+## Template Web API
+
+## In-Memory Database
+Nesta primeira etapa de desenvolvimento da API, utilizaremos um módulo do Entity Framework Core (parte do ASP.NET Core) que permite a criação de uma banco de dados em memória, não persistido. Isso nos permitirá facilmente testar as funcionalidades da API sem precisar realizar a conexão a um banco de dados remoto.
+
+Para instalar o módulo no Visual Studio 2019, basta ir no menu **Ferramentas > Gerenciador de Pacotes do NuGet > Gerenciar Pacotes do NuGet para a Solução**, pesquisar por _Microsoft.EntityFrameworkCore.InMemory_ e instalar a versão 5.0 na solução do projeto:
+
+![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/entityframework-inmemory.png)
 
 # Conexão com Banco de Dados
 Parte 3
