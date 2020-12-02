@@ -143,4 +143,7 @@ Atualizando a página do navegador, podemos agora observar o novo item na DB:
 ![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/browser-db.png)
 
 # Conexão com Banco de Dados
-Parte 3
+
+Com todas as ferramentas em mãos é hora de testar uma persistência em um banco de dados. Para tal foi utilizado o banco de dados SQL da Azure que é hospedado na nuvem, sua criação não exige instalação, apenas a criação de uma conta. Mais detalhes estão disponíveis [aqui](https://docs.microsoft.com/pt-br/azure/azure-sql/database/single-database-create-quickstart?tabs=azure-portal).
+
+A maneira de se criar e fazer uso de uma conexão com esse banco de dados através de uma API é especificado nesse [vídeo](https://www.youtube.com/watch?v=Jbs15qy4TYk&feature=youtu.be), esse exemplo segue o modelo dos exemplos anteriores e difere apenas na persistência e uso da ferramenta [Visual Code Studio](https://code.visualstudio.com), sendo que a última diferença é completamente opcional pois tudo que é realizado nela pode ser facilmente realizado através do Visual Studio.
