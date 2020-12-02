@@ -90,7 +90,6 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 * Adicionando um novo valor
 ```javascript
-import AsyncStorage from '@react-native-async-storage/async-storage';
 ...
 await AsyncStorage.setItem("chave", valor);
 ...
@@ -99,7 +98,6 @@ No trecho de código acima, se a chave informada não existir no armazenamento l
 
 * Obtendo um valor
 ```javascript
-import AsyncStorage from '@react-native-async-storage/async-storage';
 ...
 const result = await AsyncStorage.getItem("chave");
 ...
@@ -108,9 +106,79 @@ No trecho de código acima, result receberá o valor associado a chave, se houve
 
 * Removendo um valor
 ```javascript
-import AsyncStorage from '@react-native-async-storage/async-storage';
 ...
 await AsyncStorage.removeItem("chave");
 ...
 ```
 No trecho de código acima, se houver uma chave chamada "chave", ela será removida, bem como o seu valor. Mas caso não exista, nada será feito.
+
+# Realizando requisições para uma API Rest
+Nessa parte do tutorial, iremos utilizar o 'axios' para fazermos nossas requisições HTTP. Ele consegue realizar todos os tipos de requisição que o HTTP suporta. Para usá-lo, siga os passos abaixo: 
+
+1) Instale a dependência 'axios' através do seguinte comando:
+
+`expo install axios`
+
+2) Realize a importação do axios no seu código através da seguinte forma:
+
+```javascript
+import axios from 'axios';
+```
+3) Crie uma baseURL para evitar sempre digitar a URL completa da sua API da seguinte forma:
+
+```javascript
+const api = axios.create({
+  baseURL: "https://api.github.com",
+});
+```
+4) Realizando requisições do tipo GET:
+
+```javascript
+...
+try {
+   const response = await api.get('users')
+   return response
+}catch (error) {
+   alert(error)
+}
+...
+```
+
+5) Realizando requisições do tipo POST:
+
+```javascript
+...
+try {
+   const body = {image, title, content }
+   const response = await api.post("posts", body);
+   return response
+}catch (error) {
+   alert(error)
+}
+...
+```
+
+5) Realizando requisições do tipo DELETE:
+
+```javascript
+...
+try {
+   const response = await api.delete('files', { id });;
+   return response
+}catch (error) {
+   alert(error)
+}
+...
+```
+6) Realizando requisições do tipo PUT:
+
+```javascript
+...
+try {
+   const response = await api.put(`person/${person.id}`, { name: "carlos" });
+   return response
+}catch (error) {
+   alert(error)
+}
+...
+```
