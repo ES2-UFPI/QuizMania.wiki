@@ -9,5 +9,4 @@ Inpirada na missão do projeto QuizMania de promover conhecimentos de forma inte
 
 - [Web API com ASP.NET Core 5.0](https://github.com/ES2-UFPI/QuizMania/wiki/Web-API-com-ASP.NET-Core)
 
-# Product Backlog
-Disponível [aqui](https://drive.google.com/file/d/1_j941NK8dEWrOM1vwmYTUu7xhdnb1ihU/view)
+# [Product Backlog](https://drive.google.com/file/d/1_j941NK8dEWrOM1vwmYTUu7xhdnb1ihU/view)
