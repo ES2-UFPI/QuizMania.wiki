@@ -113,7 +113,7 @@ await AsyncStorage.removeItem("chave");
 No trecho de código acima, se houver uma chave chamada "chave", ela será removida, bem como o seu valor. Mas caso não exista, nada será feito.
 
 # Realizando requisições para uma API Rest
-Nessa parte do tutorial, iremos utilizar o 'axios' para fazermos nossas requisições HTTP. Ele consegue realizar todos os tipos de requisição que o HTTP suporta. Para usá-lo, siga os passos abaixo: 
+Nessa parte do tutorial, iremos utilizar o 'axios' para fazermos nossas requisições HTTP. Ele consegue realizar todos os tipos de requisição que o HTTP suporta. Usaremos para exemplificar a API do GitHub. Para usar o axios, siga os passos abaixo: 
 
 1) Instale a dependência 'axios' através do seguinte comando:
 
