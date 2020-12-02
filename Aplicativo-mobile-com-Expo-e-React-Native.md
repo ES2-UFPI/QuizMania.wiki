@@ -86,3 +86,6 @@ O resultado esperado é que apareça uma mensagem dizendo que você não está l
 ```javascript
 import AsyncStorage from '@react-native-async-storage/async-storage';
 ```
+3) O AsyncStorage, armazena dados tomando como base a ideia 'chave': valor. Então sempre que formos adicionar, remover ou obter algum dado armazenado localmente, devemos passar essa chave como parâmetro. Veja os exemplos a seguir:
+
+3.1)
