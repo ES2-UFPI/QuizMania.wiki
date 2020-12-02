@@ -86,7 +86,7 @@ O resultado esperado é que apareça uma mensagem dizendo que você não está l
 ```javascript
 import AsyncStorage from '@react-native-async-storage/async-storage';
 ```
-3) O AsyncStorage, armazena dados tomando como base a ideia 'chave': valor. Então sempre que formos adicionar, remover ou obter algum dado armazenado localmente, devemos passar essa chave como parâmetro. Veja os exemplos a seguir:
+3) O AsyncStorage, armazena dados tomando como base a ideia 'chave': valor(Esse valor deve ser uma String). Então sempre que formos adicionar, remover ou obter algum dado armazenado localmente, devemos passar essa chave como parâmetro. Veja os exemplos a seguir:
 
 * Adicionando um novo valor
 ```javascript
@@ -95,3 +95,22 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 await AsyncStorage.setItem("chave", valor);
 ...
 ```
+No trecho de código acima, se a chave informada não existir no armazenamento local, ele irá criá-la e associará o valor passado a ela. Caso já exista ele sobrescreverá o valor dessa chave com o novo valor.
+
+* Obtendo um valor
+```javascript
+import AsyncStorage from '@react-native-async-storage/async-storage';
+...
+const result = await AsyncStorage.getItem("chave");
+...
+```
+No trecho de código acima, result receberá o valor associado a chave, se houver, mas caso contrário, ele receberá null.
+
+* Removendo um valor
+```javascript
+import AsyncStorage from '@react-native-async-storage/async-storage';
+...
+await AsyncStorage.removeItem("chave");
+...
+```
+No trecho de código acima, se houver uma chave chamada "chave", ela será removida, bem como o seu valor. Mas caso não exista, nada será feito.
