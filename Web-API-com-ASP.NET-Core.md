@@ -41,8 +41,18 @@ Versões para todos os sistemas operacionais suportados podem ser baixadas [aqui
 ![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/postman-create-request.png)
 
 # Criando uma API Web
+Agora que temos as ferramentas básicas instaladas, podemos criar um novo projeto Web com modelo de dados e então testar as funcionalidades da nossa API REST.
 
-## Template Web API
+## Criando um template Web
+No Visual Studio, podemos criar um novo projeto através do menu **Arquivo > Novo > Projeto**. 
+Selecione o modelo **Aplicativo Web ASP.NET Core**, e nomeie um novo projeto.
+Crie uma nova aplicação **API Web do ASP.NET Core**, não é necessário configurar um modelo de autenticação nesta primeira etapa:
+
+![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/web-new-application.png)
+
+## Testando o template
+
+## Adicionando um Model
 
 ## In-Memory Database
 Nesta primeira etapa de desenvolvimento da API, utilizaremos um módulo do Entity Framework Core (parte do ASP.NET Core) que permite a criação de uma banco de dados em memória, não persistido. Isso nos permitirá facilmente testar as funcionalidades da API sem precisar realizar a conexão a um banco de dados remoto.
@@ -50,6 +60,12 @@ Nesta primeira etapa de desenvolvimento da API, utilizaremos um módulo do Entit
 Para instalar o módulo no Visual Studio 2019, basta ir no menu **Ferramentas > Gerenciador de Pacotes do NuGet > Gerenciar Pacotes do NuGet para a Solução**, pesquisar por _Microsoft.EntityFrameworkCore.InMemory_ e instalar a versão 5.0 na solução do projeto:
 
 ![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/entityframework-inmemory.png)
+
+## Registrando um DB Context
+
+## Adicionando um Controller com Scaffolding
+
+## Testando a API
 
 # Conexão com Banco de Dados
 Parte 3
