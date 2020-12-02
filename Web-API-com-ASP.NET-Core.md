@@ -8,9 +8,8 @@ Utilizaremos o framework ASP.NET Core versão 5.0 para desenvolvimento de uma RE
 ![](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api/_static/architecture.png?view=aspnetcore-5.0)
 
 Os tutoriais deste módulo estão divididos em 3 partes: 
-1) **Setup**: instalação do framework e ferramentas adicionais; 
-2) **Criando uma API Web**: como partir de um template e criar um novo modelo de dados; e 
-3) **Conexão com Banco de Dados**: como conectar a API a um banco de dados SQL remoto.
+1) **Setup e Criação da API Web**: instalação do framework e ferramentas e criando uma nova API; [Video Tutorial](https://youtu.be/mLs-M0_Y0go)
+2) **Conexão com Banco de Dados**: como conectar a API a um banco de dados SQL remoto. [Video Tutorial](https://www.youtube.com/watch?v=Jbs15qy4TYk&feature=youtu.be)
 
 # Setup
 
