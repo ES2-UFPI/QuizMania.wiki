@@ -56,6 +56,7 @@ O resultado esperado é que apareça uma mensagem dizendo que você não está l
 4) Concluída a etapa 3, se tudo ocorrer bem, digite o seguinte comando:
 
 `cd nome_do_projeto`
+
 5) Pronto. Você já está na pasta raiz do seu projeto.
  
 # Iniciando o servidor Expo e teste no dispositivo móvel
