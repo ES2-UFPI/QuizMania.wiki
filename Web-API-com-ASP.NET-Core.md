@@ -81,11 +81,66 @@ Para instalar o módulo no Visual Studio 2019, basta ir no menu **Ferramentas > 
 ![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/entityframework-inmemory.png)
 
 ## Registrando um DB Context
+O DB Context é responsável por coordenar as funcionalidades do _Entity Framework Core_ com o modelo especificado. Para criar um novo contexto, devemos criar uma classe que herda de `Microsoft.EntityFrameworkCore.DbContext`. Na pasta _Models_, vamos criar um novo arquivo para receber o nosso `NotaContext`, que possui um construtor padrão e um `DbSet`do modelo em questão:
+```cs
+using Microsoft.EntityFrameworkCore;
 
+namespace Notas.Models
+{
+    public class NotaContext : DbContext
+    {
+        public NotaContext(DbContextOptions<NotaContext> options) : base(options)
+        {
+
+        }
+
+        public DbSet<Nota> Notas { get; set; }
+    }
+}
+```
+
+Em seguida, precisamos registrar o DB Context criado. Em ASP.NET Core, serviços como esse devem ser registrados através de _Dependency Injection_ no container que provê os serviços para módulos controladores (próximo tópico). 
+
+No arquivo `Startup.cs`, adicionamos os novos namespaces:
+```cs
+using Microsoft.EntityFrameworkCore;
+using Notas.Models;
+```
+
+E em seguida registramos o DB Context, especificando o uso da database In-Memory:
+```cs
+public void ConfigureServices(IServiceCollection services)
+{
+    services.AddDbContext<NotaContext>(opt => opt.UseInMemoryDatabase("NotasDB"));
+    services.AddControllers();
+}
+```
 
 ## Adicionando um Controller com Scaffolding
+Scaffolding é uma funcionalidade para geração de código a partir de um determinado formato pré-definido. Podemos utilizar esta ferramenta provida pelo Entity Framework Core para criar um controlador da API REST com ações básicas. Para isso, adicionamos um novo item na pasta `Controllers` (criada pelo template Web), no menu **Adicionar > Novo Item com scaffold > Controlador API com ações, usando o Entity Framework** e preenchemos com as informações do modelo criado:
+
+![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/controller-scaffolding.png)
+
+O código gerado provê ações básicas de uma API REST, além da criação de Tasks em threads:
+```cs
+// GET: api/Notas
+[HttpGet]
+public async Task<ActionResult<IEnumerable<Nota>>> GetNotas()
+{
+    return await _context.Notas.ToListAsync();
+}
+```
 
 ## Testando a API
+Com a nossa API criada, podemos agora executar novamente o servidor e testá-la com o Postman.
+Ao executar, uma nova aba do navegador será aberta, mostrando uma DB vazia (em memória). Podemos então copiar a URL para o Postman e testar algumas funcionalidades enviando, por exemplo, uma mensagem POST com o corpo de uma nova entrada na DB:
+
+![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/postman-test-post.png)
+
+A resposta recebida deverá conter o código 201 e uma cópia do item inserido, agora com identificador.
+Atualizando a página do navegador, podemos agora observar o novo item na DB:
+
+![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/browser-db.png)
 
 # Conexão com Banco de Dados
 Parte 3
