@@ -2,8 +2,8 @@
 Expo é uma framework e uma plataforma para aplicações React Native. É um conjunto de ferramentas e serviços criados em torno de plataformas React Native e nativas que ajudam você a desenvolver, construir, implantar e iterar rapidamente em aplicativos iOS, Android e web a partir da mesma base de código JavaScript / TypeScript.
 
 Os tutoriais deste módulo estão divididos em 3 partes: 
-1) **Setup**: instalação do framework e ferramentas adicionais; [Vídeo Tutorial aqui] (https://youtu.be/mywurxy-Eqs)
-2) **Criando um app**: como partir de um template criar um app; [Vídeo Tutorial aqui] (https://youtu.be/mywurxy-Eqs?t=299)
+1) **Setup**: instalação do framework e ferramentas adicionais; [Vídeo Tutorial aqui](https://youtu.be/mywurxy-Eqs)
+2) **Criando um app**: como partir de um template criar um app; [Vídeo Tutorial aqui](https://youtu.be/mywurxy-Eqs?t=299)
 3) **Iniciando o servidor Expo, testando no dispositivo móvel e persistindo dados localmente**: como ver em tempo real o código que está sendo desenvolvido na plataforma mobile; [Vídeo Tutorial aqui](https://youtu.be/xQ13uabSQlc)
 4) **Realizando requisições para uma API Rest**: como realizar acessos a endpoint de uma API Rest através do aplicativo [Vídeo Tutorial aqui](https://youtu.be/FarE9Eavp8Q)
 
