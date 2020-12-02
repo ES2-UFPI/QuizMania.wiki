@@ -16,6 +16,7 @@ Para iniciar a configuração, devemos instalar a versão mais atual do NodeJS n
 4) Pronto. Node e NPM estão instalados na sua máquina
 ## Linux
 1) Execute os seguintes comandos:
+
 `sudo apt-get update`
 `sudo apt-get install nodejs`
 
