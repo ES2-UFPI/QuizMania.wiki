@@ -18,9 +18,16 @@ Para iniciar a configuração, devemos instalar a versão mais atual do NodeJS n
 1) Execute os seguintes comandos:
 
 `sudo apt-get update`
+
 `sudo apt-get install nodejs`
 
-2)
+2) Aguarde a instalação
+3) Pronto. Node e NPM estão instalados na sua máquina
+
+## Verificando a instalação
+Para sabermos se a instalação foi feita com sucesso, digite o seguinte comando no seu terminal e veja se o retorno é a versão do node que você instalou
+
+`node -v`
 # Criando uma API Web
 Parte 2
 
