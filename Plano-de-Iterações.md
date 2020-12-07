@@ -13,7 +13,7 @@
 | Data de Término| 23/12/2020 |
 | Total de Pontos | A definir |
 | Duração | 14 dias |
-| Líder | [Daniel](@DanielDantasL) |
+| Líder | [Daniel Dantas](@DanielDantasL) |
 
 # Papéis
 | Papel | Nome |
