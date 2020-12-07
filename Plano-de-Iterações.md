@@ -1,7 +1,7 @@
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
-| 06/12/2020 | 0.1 | Definição da primeira iteração | Estevam Amorim de Carvalho Alves |
+| 06/12/2020 | 0.1 | Definição da primeira iteração | [Estevam Amorim](@EstevamAmorim) |
 
 
 # 1º Iteração
