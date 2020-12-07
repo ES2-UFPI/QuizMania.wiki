@@ -1,10 +1,14 @@
 # Visão Geral
+[INSERIR VISAO GERAL AQUI]
+
+***
+
 
 # Detalhamento dos Módulos
+![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/modulos-detalhamento.png)
 
 ## Aplicação Mobile
-
-# Detalhamento de Módulos
+[INSERIR DETALHAMENTO AQUI]
 
 ## API Rest
 Este é um módulo da camada lógica responsável por receber requisições HTTP da aplicação cliente, analisá-las e coordenar requisições e alterações à camada de dados persistida em um banco de dados SQL. O módulo será executado em uma aplicação em nuvem, como mostra em o Diagrama de Implantação (próximo tópico). Os principais sub-módulos incluem:
@@ -23,6 +27,9 @@ Este sub-módulo detém a conexão para com camada de persistência de dados. At
 ## Banco de Dados
 A aplicação utilizará um banco de dados SQL hospedado na nuvem (Microsoft Azure), como mostra o Diagrama de Implantação.
 Este módulo possui baixa complexidade, apenas forneçando um serviço de persistência de dados a serem utilizados (lidos e escritos) pela camada lógica rodando da API Rest.
+
+
+***
 
 # Diagrama de Implantação
 
