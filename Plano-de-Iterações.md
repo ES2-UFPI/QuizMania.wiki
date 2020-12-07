@@ -13,7 +13,7 @@
 | Data de Término| 23/12/2020 |
 | Total de Pontos | A definir |
 | Duração | 14 dias |
-| Líder | @DanielDantasL |
+| Líder | [Daniel](@DanielDantasL) |
 
 ## Estorias do Sprint
 | Casos de Uso | Pontos | Responsável| Finalizada
