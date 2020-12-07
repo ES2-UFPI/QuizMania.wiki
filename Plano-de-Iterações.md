@@ -15,6 +15,13 @@
 | Duração | 14 dias |
 | Líder | [Daniel](@DanielDantasL) |
 
+# Papéis
+| Papel | Nome |
+|:---|:---|
+| Desenvolvedor e Avaliador |[Carlos Daniel](@carlosdac)|
+| Desenvolvedor e Avaliador |[Daniel Dantas](@DanielDantasL)|
+| Desenvolvedor e Avaliador |[Estevam Amorim](@EstevamAmorim)|
+
 ## Historia planejada do Sprint
 | Casos de Uso | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|
