@@ -13,7 +13,7 @@
 | Data de Término| 23/12/2020 |
 | Total de Pontos | 16 |
 | Duração | 14 dias |
-| Líder | [Daniel Dantas](@DanielDantasL) |
+| Líder | [Estevam Amorim](@EstevamAmorim) |
 
 # Papéis
 | Papel | Nome |
@@ -25,8 +25,8 @@
 ## Historia planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Resposta de Quiz| Resposta de Quiz |[iss1](https://github.com/ES2-UFPI/QuizMania/issues/1)| 7 | [Daniel Dantas](@DanielDantasL) | :white_check_mark: |
-Sistema de Experiência | Ganho de pontos de experiência|[iss2](https://github.com/ES2-UFPI/QuizMania/issues/2)| 3 |[Estevam Amorim](@EstevamAmorim) | :white_check_mark:|
-Sistema de Experiência| Progressão de níveis |[iss3](https://github.com/ES2-UFPI/QuizMania/issues/3) | 2 | [Estevam Amorim](@EstevamAmorim)| :white_check_mark: |
-Sistema de Gold | Ganho de gold |[iss4](https://github.com/ES2-UFPI/QuizMania/issues/4)| 2 |[Carlos Daniel](@carlosdac) | :white_check_mark: |
-Sistema de Gold| Uso de gold |[iss5](https://github.com/ES2-UFPI/QuizMania/issues/5)| 2 |[Carlos Daniel](@carlosdac)| :white_check_mark: |
+Resposta de Quiz| Resposta de Quiz |[iss1](https://github.com/ES2-UFPI/QuizMania/issues/1)| 7 | [Daniel Dantas](@DanielDantasL) |  |
+Sistema de Experiência | Ganho de pontos de experiência|[iss2](https://github.com/ES2-UFPI/QuizMania/issues/2)| 3 |[Estevam Amorim](@EstevamAmorim) | |
+Sistema de Experiência| Progressão de níveis |[iss3](https://github.com/ES2-UFPI/QuizMania/issues/3) | 2 | [Estevam Amorim](@EstevamAmorim)|  |
+Sistema de Gold | Ganho de gold |[iss4](https://github.com/ES2-UFPI/QuizMania/issues/4)| 2 |[Carlos Daniel](@carlosdac) |  |
+Sistema de Gold| Uso de gold |[iss5](https://github.com/ES2-UFPI/QuizMania/issues/5)| 2 |[Carlos Daniel](@carlosdac)|  |
