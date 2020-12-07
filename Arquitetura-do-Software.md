@@ -16,7 +16,13 @@ Essa camada é responsável pela implementação das regras de negócio do siste
 ![](https://github.com/ES2-UFPI/QuizMania/blob/main/Wiki/Images/modulos-detalhamento.png)
 
 ## Aplicação Mobile
-[INSERIR DETALHAMENTO AQUI]
+Este é um módulo da camada lógica responsável por permitir a interação do usuário com o sistema para cada interação, realizar uma ou mais requisições para a camada lógica. Esse módulo possui os seguintes submódulos:
+
+### Interação
+Submódulo responsável por permitir a envio de dados por parte do usuário para o servidor e exibir ao usuário dados enviados pelo servidor, bem como realizar a persistência e a captura de dados num armazenamento de dados local. 
+
+### Conexão com a API Rest
+Submódulo responsável por receber e enviar requisições para o servidor através de uma conexão HTTP/HTTPS. Os dados enviados para o servidor são obtidos através do submódulo de Interação e os dados recebidos do servidor são enviados também para o submódulo de Interação, para que ele possa exibi-los ao cliente.
 
 ## API Rest
 Este é um módulo da camada lógica responsável por receber requisições HTTP da aplicação cliente, analisá-las e coordenar requisições e alterações à camada de dados persistida em um banco de dados SQL. O módulo será executado em uma aplicação em nuvem, como mostra em o Diagrama de Implantação (próximo tópico). Os principais sub-módulos incluem:
@@ -35,6 +41,14 @@ Este sub-módulo detém a conexão para com camada de persistência de dados. At
 ## Banco de Dados
 A aplicação utilizará um banco de dados SQL hospedado na nuvem (Microsoft Azure), como mostra o Diagrama de Implantação.
 Este módulo possui baixa complexidade, apenas forneçando um serviço de persistência de dados a serem utilizados (lidos e escritos) pela camada lógica rodando da API Rest.
+
+
+***
+# Padrões de Projetos utilizados
+
+## Facade
+
+## Singleton  
 
 
 ***
