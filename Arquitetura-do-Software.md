@@ -40,16 +40,16 @@ Este sub-módulo detém a conexão para com camada de persistência de dados. At
 
 ## Banco de Dados
 A aplicação utilizará um banco de dados SQL hospedado na nuvem (Microsoft Azure), como mostra o Diagrama de Implantação.
-Este módulo possui baixa complexidade, apenas forneçando um serviço de persistência de dados a serem utilizados (lidos e escritos) pela camada lógica rodando da API Rest.
+Este módulo possui baixa complexidade, apenas fornecendo um serviço de persistência de dados a serem utilizados (lidos e escritos) pela camada lógica rodando da API Rest.
 
 
 ***
 # Padrões de Projetos utilizados
 
 ## Facade
-
+É uma classe que fornece uma interface simples para um subsistema complexo que contém muitas partes que se movem. Uma fachada pode fornecer funcionalidades limitadas em comparação com trabalhar com os subsistemas diretamente. Contudo, ela inclui apenas aquelas funcionalidades que o cliente se importa. A ideia de implementação desse padrão, é garantir que ao implementar funcionalidades mais complexas, não haja uma dependência forte.
 ## Singleton  
-
+O Padrão Singleton tem como definição garantir que uma classe tenha apenas uma instância de si mesma e que forneça um ponto global de acesso a ela. Ou seja, uma classe gerencia a própria instância dela além de evitar que qualquer outra classe crie uma instância dela. Para criar a instancia tem-se que passar pela classe obrigatoriamente, nenhuma outra classe pode instanciar ela. O Padrão Singleton também oferece um ponto global de acesso a sua instância. A própria classe sempre vai oferecer a própria instância dela e caso não tenha ainda uma instância, então ela mesma cria e retorna essa nova instância criada. Ele será utilizado para evitar que várias instâncias do submódulo de Conexão com a API Rest sejam criadas, haja vista que, criada uma instância, não há problemas em compartilhar essa instância em vários locais diferentes da Interface.
 
 ***
 
