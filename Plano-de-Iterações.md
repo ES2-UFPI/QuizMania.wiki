@@ -27,6 +27,6 @@
 |:---|:---|:---|:--- |:---|:---|
 Resposta de Quiz| Resposta de Quiz |[iss1](https://github.com/ES2-UFPI/QuizMania/issues/1)| 7 | [Daniel Dantas](@DanielDantasL) |  |
 Sistema de Experiência | Ganho de pontos de experiência|[iss2](https://github.com/ES2-UFPI/QuizMania/issues/2)| 3 |[Estevam Amorim](@EstevamAmorim) | |
-Sistema de Experiência| Progressão de níveis |[iss3](https://github.com/ES2-UFPI/QuizMania/issues/3) | 2 | [Estevam Amorim](@EstevamAmorim)|  |
+Sistema de Experiência| Progressão de níveis |[iss3](https://github.com/ES2-UFPI/QuizMania/issues/3) | 3 | [Estevam Amorim](@EstevamAmorim)|  |
 Sistema de Gold | Ganho de gold |[iss4](https://github.com/ES2-UFPI/QuizMania/issues/4)| 2 |[Carlos Daniel](@carlosdac) |  |
-Sistema de Gold| Uso de gold |[iss5](https://github.com/ES2-UFPI/QuizMania/issues/5)| 2 |[Carlos Daniel](@carlosdac)|  |
+Sistema de Gold| Uso de gold |[iss5](https://github.com/ES2-UFPI/QuizMania/issues/5)| 4 |[Carlos Daniel](@carlosdac)|  |
