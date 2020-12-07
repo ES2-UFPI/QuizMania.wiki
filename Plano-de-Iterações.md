@@ -15,10 +15,10 @@
 | Duração | 14 dias |
 | Líder | [Daniel](@DanielDantasL) |
 
-## Estorias do Sprint
-| Casos de Uso | Pontos | Responsável| Finalizada
-|:--- |:--- |:--- |:--- | 
-| Resposta de quiz | A definir| A definir | :white_check_mark: |
+## Historia planejada do Sprint
+| Casos de Uso | Issues | Pontos | Responsável| Finalizada
+|:---|:---|:---|:--- |:---|
+| Resposta de quiz |#4| A definir| A definir | :white_check_mark: |
 | Ganho de pontos de experiência| A definir | A definir| :white_check_mark:|
 | Progressão de níveis | A definir | A definir | :white_check_mark: |
 | Ganho de gold | A definir | A definir| :white_check_mark: |
