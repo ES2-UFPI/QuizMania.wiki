@@ -18,8 +18,8 @@
 ## Historia planejada do Sprint
 | Casos de Uso | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|
-| Resposta de quiz |[i](#4)| A definir| A definir | :white_check_mark: |
-| Ganho de pontos de experiência| A definir | A definir| :white_check_mark:|
-| Progressão de níveis | A definir | A definir | :white_check_mark: |
-| Ganho de gold | A definir | A definir| :white_check_mark: |
-| Uso de gold | A definir | A definir | :white_check_mark: |
+| Resposta de quiz |[iss](#1)| A definir| A definir | :white_check_mark: |
+| Ganho de pontos de experiência|[iss](#2)| A definir | A definir| :white_check_mark:|
+| Progressão de níveis |[iss](#3)| A definir | A definir | :white_check_mark: |
+| Ganho de gold |[iss](#4)| A definir | A definir| :white_check_mark: |
+| Uso de gold |[iss](#5)| A definir | A definir | :white_check_mark: |
