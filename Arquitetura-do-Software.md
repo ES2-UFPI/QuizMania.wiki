@@ -7,7 +7,7 @@
 # Detalhamento de Módulos
 
 ## API Rest
-Este é um módulo da camada lógica responsável por receber requisições HTTP da aplicação cliente, analisá-las e coordenar requisições e alterações à camada de dados persistida em um banco de dados SQL. Os principais sub-módulos incluem:
+Este é um módulo da camada lógica responsável por receber requisições HTTP da aplicação cliente, analisá-las e coordenar requisições e alterações à camada de dados persistida em um banco de dados SQL. O módulo será executado em uma aplicação em nuvem, como mostra em o Diagrama de Implantação (próximo tópico). Os principais sub-módulos incluem:
 
 ### Modelo
 Determina quais dados definem um determinado objeto (por exemplo, o Personagem do Usuário) a ser persistido no banco de dados. Utiliza-se de um subconjunto de dados, chamado _Data Transfer Object_ (DTO), o qual contém as informações expostas para a aplicação cliente.
@@ -20,6 +20,9 @@ O sub-módulo de controle é reponsável por disponibilizar uma API Rest na Web 
 ### DB Context
 Este sub-módulo detém a conexão para com camada de persistência de dados. Através do seu conhecimento sobre o modelo de dados ao qual provê suas funcionalidades, é capaz de ler e escrever em entradas do banco de dados.
 
+## Banco de Dados
+A aplicação utilizará um banco de dados SQL hospedado na nuvem (Microsoft Azure), como mostra o Diagrama de Implantação.
+Este módulo possui baixa complexidade, apenas forneçando um serviço de persistência de dados a serem utilizados (lidos e escritos) pela camada lógica rodando da API Rest.
 
 # Diagrama de Implantação
 
