@@ -27,6 +27,6 @@
 |:---|:---|:---|:--- |:---|:---|
 Resposta de Quiz| Resposta de Quiz |[iss1](https://github.com/ES2-UFPI/QuizMania/issues/1)| A definir| A definir | :white_check_mark: |
 Sistema de Experiência | Ganho de pontos de experiência|[iss2](https://github.com/ES2-UFPI/QuizMania/issues/2)| A definir | A definir| :white_check_mark:|
-Sistema de Experiência | Progressão de níveis |[iss3](https://github.com/ES2-UFPI/QuizMania/issues/3)| A definir | A definir | :white_check_mark: |
+|| Progressão de níveis |[iss3](https://github.com/ES2-UFPI/QuizMania/issues/3)| A definir | A definir | :white_check_mark: |
 Sistema de Gold | Ganho de gold |[iss4](https://github.com/ES2-UFPI/QuizMania/issues/4)| A definir | A definir| :white_check_mark: |
 Sistema de Gold| Uso de gold |[iss5](https://github.com/ES2-UFPI/QuizMania/issues/5)| A definir | A definir | :white_check_mark: |
