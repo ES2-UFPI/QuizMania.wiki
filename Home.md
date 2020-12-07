@@ -13,3 +13,4 @@ Inpirada na missão do projeto QuizMania de promover conhecimentos de forma inte
 
 - [Product Backlog](https://drive.google.com/file/d/1_j941NK8dEWrOM1vwmYTUu7xhdnb1ihU/view)
 - [Arquitetura do Software](https://github.com/ES2-UFPI/QuizMania/wiki/Arquitetura-do-Software)
+- [Plano de Iterações](https://github.com/ES2-UFPI/QuizMania/wiki/Plano-de-Itera%C3%A7%C3%B5es)
