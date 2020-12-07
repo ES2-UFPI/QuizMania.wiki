@@ -12,4 +12,4 @@ Inpirada na missão do projeto QuizMania de promover conhecimentos de forma inte
 # Links
 
 - [Product Backlog](https://drive.google.com/file/d/1_j941NK8dEWrOM1vwmYTUu7xhdnb1ihU/view)
-- [Arquitetura do Software](https://github.com/ES2-UFPI/TourMaker/wiki/Arquitetura-do-Software)
+- [Arquitetura do Software](https://github.com/ES2-UFPI/QuizMania/wiki/Arquitetura-do-Software)
