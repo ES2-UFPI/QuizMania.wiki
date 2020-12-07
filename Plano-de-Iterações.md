@@ -11,7 +11,7 @@
 |:--- |:--- |
 | Data de Início | 09/12/2020|
 | Data de Término| 23/12/2020 |
-| Total de Pontos | 17 |
+| Total de Pontos | 16 |
 | Duração | 14 dias |
 | Líder | [Daniel Dantas](@DanielDantasL) |
 
