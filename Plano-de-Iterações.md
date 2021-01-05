@@ -22,7 +22,7 @@
 | Desenvolvedor e Avaliador |[Daniel Dantas](https://github.com/DanielDantasL)|
 | Desenvolvedor e Avaliador |[Estevam Amorim](https://github.com/EstevamAmorim)|
 
-## Historia Planejada do Sprint
+## História Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
 Resposta de Quiz| Resposta de Quiz |[iss1](https://github.com/ES2-UFPI/QuizMania/issues/1)| 7 | [Daniel Dantas](https://github.com/DanielDantasL) |  |
