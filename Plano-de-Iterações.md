@@ -30,3 +30,12 @@ Sistema de Experiência | Ganho de pontos de experiência|[iss2](https://github.
 Sistema de Experiência| Progressão de níveis |[iss3](https://github.com/ES2-UFPI/QuizMania/issues/3) | 3 | [Estevam Amorim](https://github.com/EstevamAmorim)|  |
 Sistema de Gold | Ganho de gold |[iss4](https://github.com/ES2-UFPI/QuizMania/issues/4)| 2 |[Carlos Daniel](https://github.com/carlosdac) |  |
 Sistema de Gold| Uso de gold |[iss5](https://github.com/ES2-UFPI/QuizMania/issues/5)| 4 |[Carlos Daniel](https://github.com/carlosdac)|  |
+
+# Avaliação do desempenho
+| Membro | Desempenho | Avaliação
+|:---|:---|:---|
+|[Carlos Daniel](https://github.com/carlosdac)|Executou com êxito tudo o que foi proposto.| 1.0|
+|[Daniel Dantas](https://github.com/DanielDantasL)|Executou com êxito tudo o que foi proposto.|1.0|
+|[Estevam Amorim](https://github.com/EstevamAmorim)|Executou com êxito tudo o que foi proposto.|1.0|
+
+
