@@ -6,7 +6,7 @@
 
 # 1º Iteração
 
-## Informações do sprint
+## Informações do Sprint
 | Descrição | Valor |
 |:--- |:--- |
 | Data de Início | 09/12/2020|
@@ -22,7 +22,7 @@
 | Desenvolvedor e Avaliador |[Daniel Dantas](https://github.com/DanielDantasL)|
 | Desenvolvedor e Avaliador |[Estevam Amorim](https://github.com/EstevamAmorim)|
 
-## Historia planejada do Sprint
+## Historia Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
 Resposta de Quiz| Resposta de Quiz |[iss1](https://github.com/ES2-UFPI/QuizMania/issues/1)| 7 | [Daniel Dantas](https://github.com/DanielDantasL) |  |
@@ -31,7 +31,7 @@ Sistema de Experiência| Progressão de níveis |[iss3](https://github.com/ES2-U
 Sistema de Gold | Ganho de gold |[iss4](https://github.com/ES2-UFPI/QuizMania/issues/4)| 2 |[Carlos Daniel](https://github.com/carlosdac) |  |
 Sistema de Gold| Uso de gold |[iss5](https://github.com/ES2-UFPI/QuizMania/issues/5)| 4 |[Carlos Daniel](https://github.com/carlosdac)|  |
 
-## Avaliação do desempenho
+## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
 |[Carlos Daniel](https://github.com/carlosdac)|Executou com êxito tudo o que foi proposto.| 1.0|
