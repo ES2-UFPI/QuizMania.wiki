@@ -15,7 +15,7 @@
 | Duração | 14 dias |
 | Líder | [Estevam Amorim](https://github.com/EstevamAmorim) |
 
-# Papéis
+## Papéis
 | Papel | Nome |
 |:---|:---|
 | Desenvolvedor e Avaliador |[Carlos Daniel](https://github.com/carlosdac)|
@@ -31,7 +31,7 @@ Sistema de Experiência| Progressão de níveis |[iss3](https://github.com/ES2-U
 Sistema de Gold | Ganho de gold |[iss4](https://github.com/ES2-UFPI/QuizMania/issues/4)| 2 |[Carlos Daniel](https://github.com/carlosdac) |  |
 Sistema de Gold| Uso de gold |[iss5](https://github.com/ES2-UFPI/QuizMania/issues/5)| 4 |[Carlos Daniel](https://github.com/carlosdac)|  |
 
-# Avaliação do desempenho
+## Avaliação do desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
 |[Carlos Daniel](https://github.com/carlosdac)|Executou com êxito tudo o que foi proposto.| 1.0|
