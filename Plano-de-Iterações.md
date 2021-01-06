@@ -1,7 +1,8 @@
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
-| 06/12/2020 | 0.1 | Definição da primeira iteração | [Estevam Amorim](https://github.com/EstevamAmorim) |
+| 06/12/2020 | 0.1 | Definição da 1ª iteração | [Estevam Amorim](https://github.com/EstevamAmorim) |
+| 06/01/2021 | 0.2 | Sprint Review da 1ª iteração | [Daniel Dantas](https://github.com/DanielDantasL) |
 
 
 # 1º Iteração
@@ -25,17 +26,37 @@
 ## História Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Resposta de Quiz| Resposta de Quiz |[iss1](https://github.com/ES2-UFPI/QuizMania/issues/1)| 7 | [Daniel Dantas](https://github.com/DanielDantasL) |  |
-Sistema de Experiência | Ganho de pontos de experiência|[iss2](https://github.com/ES2-UFPI/QuizMania/issues/2)| 3 |[Estevam Amorim](https://github.com/EstevamAmorim) | |
-Sistema de Experiência| Progressão de níveis |[iss3](https://github.com/ES2-UFPI/QuizMania/issues/3) | 3 | [Estevam Amorim](https://github.com/EstevamAmorim)|  |
-Sistema de Gold | Ganho de gold |[iss4](https://github.com/ES2-UFPI/QuizMania/issues/4)| 2 |[Carlos Daniel](https://github.com/carlosdac) |  |
-Sistema de Gold| Uso de gold |[iss5](https://github.com/ES2-UFPI/QuizMania/issues/5)| 4 |[Carlos Daniel](https://github.com/carlosdac)|  |
+Sistema de Quiz| Resposta de Quiz |[#1](https://github.com/ES2-UFPI/QuizMania/issues/1), [#7](https://github.com/ES2-UFPI/QuizMania/issues/7), [#15](https://github.com/ES2-UFPI/QuizMania/issues/15), [#19](https://github.com/ES2-UFPI/QuizMania/issues/19)| 7 | [Daniel Dantas](https://github.com/DanielDantasL) |<ul><li>[x] Sim</li></ul>|
+Sistema de Experiência | Ganho de pontos de experiência|[#2](https://github.com/ES2-UFPI/QuizMania/issues/2), [#8](https://github.com/ES2-UFPI/QuizMania/issues/8)| 3 |[Estevam Amorim](https://github.com/EstevamAmorim) |<ul><li>[x] Sim</li></ul>|
+Sistema de Experiência| Progressão de níveis |[#3](https://github.com/ES2-UFPI/QuizMania/issues/3), [#9](https://github.com/ES2-UFPI/QuizMania/issues/9)| 3 | [Estevam Amorim](https://github.com/EstevamAmorim)|<ul><li>[x] Sim</li></ul>|
+Sistema de Gold | Ganho de gold |[#10](https://github.com/ES2-UFPI/QuizMania/issues/10)| 2 |[Carlos Daniel](https://github.com/carlosdac) |<ul><li>[x] Sim</li></ul>|
+Sistema de Gold| Uso de gold |[#4](https://github.com/ES2-UFPI/QuizMania/issues/4), [#5](https://github.com/ES2-UFPI/QuizMania/issues/5)| 4 |[Carlos Daniel](https://github.com/carlosdac)|<ul><li>[x] Sim</li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-|[Carlos Daniel](https://github.com/carlosdac)|Executou com êxito tudo o que foi proposto.| 1.0|
-|[Daniel Dantas](https://github.com/DanielDantasL)|Executou com êxito tudo o que foi proposto.|1.0|
-|[Estevam Amorim](https://github.com/EstevamAmorim)|Executou com êxito tudo o que foi proposto.|1.0|
+|[Carlos Daniel](https://github.com/carlosdac)|Executou com êxito as atividades propostas.| 1.0|
+|[Daniel Dantas](https://github.com/DanielDantasL)|Executou com êxito as atividades propostas.|1.0|
+|[Estevam Amorim](https://github.com/EstevamAmorim)|Executou com êxito as atividades propostas.|1.0|
 
+## Sprint Review
 
+### Planejado
+
+- Sistema de Quiz: Receber e exibir para o usuário um conjunto de perguntas e respostas recebidas de um backend;
+- Sistema de Quiz: Enviar as alternativas escolhidas por um usuário para o backend e receber informações sobre a quantidade de acertos e ganhos de recursos;
+- Sistema de Experiência: O personagem de um usuário deve adquirir Experiência ao acertar perguntas de um Quiz;
+- Sistema de Experiência: O usuário deve receber um feedback quando o seu personagem recebe Experiência e/ou aumenta o seu Level;
+- Sistema de Gold: O personagem de um usuário deve receber recursos (Gold) ao acertar perguntas de um Quiz;
+- Sistema de Gold: O usuário deve poder enviar requisições de gasto de gold para aquisições de melhorias para o seu personagem, as quais devem ser autorizadas, tratadas e respondidas pelo backend de acordo com as regras de negócio;
+- User Interface: O usuário deve receber feedbacks e informações ao realizar as ações planejadas.
+
+### Implementado
+
+- Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
+
+## Sprint Retrospective [A ser realizado na aula do dia 06/01/2021]
+
+### Problemas
+
+### Ações
