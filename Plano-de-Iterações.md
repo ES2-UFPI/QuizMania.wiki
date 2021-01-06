@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
 | 06/12/2020 | 0.1 | Definição da 1ª iteração | [Estevam Amorim](https://github.com/EstevamAmorim) |
-| 05/12/2020 | 0.2 | Adição de avaliação do desempenho | [Estevam Amorim](https://github.com/EstevamAmorim) |
+| 05/01/2021 | 0.2 | Adição de avaliação do desempenho | [Estevam Amorim](https://github.com/EstevamAmorim) |
 | 06/01/2021 | 0.3 | Sprint Review da 1ª iteração | [Daniel Dantas](https://github.com/DanielDantasL) |
 
 
