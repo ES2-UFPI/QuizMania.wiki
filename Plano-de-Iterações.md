@@ -27,8 +27,7 @@
 ## História Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Sistema de Quiz| Resposta de Quiz |[#1](https://github.com/ES2-UFPI/QuizMania/issues/1), [#7](https://github.com/ES2-UFPI/QuizMania/issues/7), [#15](https://github.com/ES2-UFPI/QuizMania/issues/15), [#19](https://github.com/ES2-UFPI/QuizMania/issues/19)| 7 | [Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) (Backend), 
-[Carlos](https://github.com/carlosdac) (Frontend)|<ul><li>[x] Sim</li></ul>|
+Sistema de Quiz| Resposta de Quiz |[#1](https://github.com/ES2-UFPI/QuizMania/issues/1), [#7](https://github.com/ES2-UFPI/QuizMania/issues/7), [#15](https://github.com/ES2-UFPI/QuizMania/issues/15), [#19](https://github.com/ES2-UFPI/QuizMania/issues/19)| 7 | [Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) (Backend),     [Carlos](https://github.com/carlosdac) (Frontend)|<ul><li>[x] Sim</li></ul>|
 Sistema de Experiência | Ganho de pontos de experiência|[#2](https://github.com/ES2-UFPI/QuizMania/issues/2), [#8](https://github.com/ES2-UFPI/QuizMania/issues/8)| 3 |[Daniel](https://github.com/DanielDantasL) (Backend), [Carlos](https://github.com/carlosdac) (Frontend)|<ul><li>[x] Sim</li></ul>|
 Sistema de Experiência| Progressão de níveis |[#3](https://github.com/ES2-UFPI/QuizMania/issues/3), [#9](https://github.com/ES2-UFPI/QuizMania/issues/9)| 3 | [Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) (Backend), [Carlos](https://github.com/carlosdac) (Frontend)|<ul><li>[x] Sim</li></ul>|
 Sistema de Gold | Ganho de gold |[#10](https://github.com/ES2-UFPI/QuizMania/issues/10)| 2 |[Estevam](https://github.com/EstevamAmorim) (Backend), [Carlos](https://github.com/carlosdac) (Frontend) |<ul><li>[x] Sim</li></ul>|
