@@ -1,9 +1,10 @@
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
-| 06/12/2020 | 0.1 | Definição da 1ª iteração | [Estevam Amorim](https://github.com/EstevamAmorim) |
+| 06/12/2020 | 0.1 | Planejamento da 1ª iteração | [Estevam Amorim](https://github.com/EstevamAmorim) |
 | 05/01/2021 | 0.2 | Adição de avaliação do desempenho | [Estevam Amorim](https://github.com/EstevamAmorim) |
-| 06/01/2021 | 0.3 | Sprint Review da 1ª iteração | [Daniel Dantas](https://github.com/DanielDantasL) |
+| 06/01/2021 | 0.3 | Sprint Review e Retrospective da 1ª iteração | [Daniel Dantas](https://github.com/DanielDantasL) |
+| 06/01/2021 | 0.4 | Planejamento da 2ª iteração | [Daniel Dantas](https://github.com/DanielDantasL) |
 
 
 # 1º Iteração
@@ -71,3 +72,59 @@ Sistema de Gold| Uso de gold |[#4](https://github.com/ES2-UFPI/QuizMania/issues/
 - Utilizar Integração Contínua para testes da consistência da aplicação durante o desenvolvimento;
 - Direcionar o desenvolvimento das lógicas de negócio para serem tratadas no Backend o máximo possível;
 - Detalhar melhor as tarefas durante o planejamento da sprint.
+
+
+***
+
+# 2º Iteração
+
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 11/01/2021 |
+| Data de Término | 18/01/2021 |
+| Total de Pontos | -- |
+| Duração | 7 dias |
+| Líder | [Daniel Dantas](https://github.com/DanielDantasL) |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| Desenvolvedor e Avaliador | [Carlos Daniel](https://github.com/carlosdac) |
+| Desenvolvedor e Avaliador | [Daniel Dantas](https://github.com/DanielDantasL) |
+| Desenvolvedor e Avaliador | [Estevam Amorim](https://github.com/EstevamAmorim) |
+
+## História Planejada do Sprint
+| Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
+|:---|:---|:---|:--- |:---|:---|
+Sistema de Experiência | Ganho de pontos de experiência|[#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | X |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Experiência | Ganho de pontos de experiência|[#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | X |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Experiência | Ganho de pontos de experiência|[#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | X |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Experiência | Ganho de pontos de experiência|[#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | X |  | <ul><li>[ ] ? </li></ul> |
+
+## Avaliação do Desempenho
+| Membro | Desempenho | Avaliação
+|:---|:---|:---|
+|[Carlos Daniel](https://github.com/carlosdac)| | |
+|[Daniel Dantas](https://github.com/DanielDantasL)| | |
+|[Estevam Amorim](https://github.com/EstevamAmorim)| | |
+
+## Sprint Review
+
+### Planejado
+
+- WIP
+
+### Implementado
+
+- WIP
+
+## Sprint Retrospective
+
+### Problemas
+
+- WIP
+
+### Ações
+
+- WIP
