@@ -56,8 +56,18 @@ Sistema de Gold| Uso de gold |[#4](https://github.com/ES2-UFPI/QuizMania/issues/
 
 - Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 
-## Sprint Retrospective [A ser realizado na aula do dia 06/01/2021]
+## Sprint Retrospective
 
 ### Problemas
 
+- Movimentação dos cards no projeto ainda é muito manual;
+- Bugs nas funcionalidades só foram descobertos após a sua finalização e review;
+- Poucas pessoas na equipe sobrecarregaram o desenvolvimento do Frontend;
+- A especificação das tarefas e issues foram sendo feitas durante a sprint, o que pode trazer problemas de planejamento no futuro.
+
 ### Ações
+
+- Utilizar as ferramentas de automatização do GitHub para agilizar o controle do projeto;
+- Utilizar Integração Contínua para testes da consistência da aplicação durante o desenvolvimento;
+- Direcionar o desenvolvimento das lógicas de negócio para serem tratadas no Backend o máximo possível;
+- Detalhar melhor as tarefas durante o planejamento da sprint.
