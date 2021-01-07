@@ -82,9 +82,9 @@ Sistema de Gold| Uso de gold |[#4](https://github.com/ES2-UFPI/QuizMania/issues/
 | Descrição | Valor |
 |:--- |:--- |
 | Data de Início | 11/01/2021 |
-| Data de Término | 18/01/2021 |
-| Total de Pontos | -- |
-| Duração | 7 dias |
+| Data de Término | 20/01/2021 |
+| Total de Pontos | 22 |
+| Duração | 9 dias |
 | Líder | [Daniel Dantas](https://github.com/DanielDantasL) |
 
 ## Papéis
@@ -97,10 +97,11 @@ Sistema de Gold| Uso de gold |[#4](https://github.com/ES2-UFPI/QuizMania/issues/
 ## História Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Sistema de Experiência | Ganho de pontos de experiência|[#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | X |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Experiência | Ganho de pontos de experiência|[#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | X |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Experiência | Ganho de pontos de experiência|[#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | X |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Experiência | Ganho de pontos de experiência|[#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | X |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Personagem | Personalizar Personagem | [#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | 10 |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Quiz       | Criar uma nova Pergunta | [#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | 5  |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Quiz       | Deletar uma Pergunta    | [#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | 2  |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Quiz       | Criar um novo Quiz      | [#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | 3  |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Quiz       | Deletar um Quiz         | [#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | 2  |  | <ul><li>[ ] ? </li></ul> |
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
