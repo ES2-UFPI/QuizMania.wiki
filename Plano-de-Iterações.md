@@ -97,11 +97,11 @@ Sistema de Gold| Uso de gold |[#4](https://github.com/ES2-UFPI/QuizMania/issues/
 ## História Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Sistema de Personagem | Personalizar Personagem | [#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | 10 |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Quiz       | Criar uma nova Pergunta | [#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | 5  |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Quiz       | Deletar uma Pergunta    | [#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | 2  |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Quiz       | Criar um novo Quiz      | [#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | 3  |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Quiz       | Deletar um Quiz         | [#X](https://github.com/ES2-UFPI/QuizMania/issues/X) | 2  |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Personagem | Personalizar Personagem | [#48](https://github.com/ES2-UFPI/QuizMania/issues/48), [#49](https://github.com/ES2-UFPI/QuizMania/issues/49), [#50](https://github.com/ES2-UFPI/QuizMania/issues/50), [#51](https://github.com/ES2-UFPI/QuizMania/issues/51), [#52](https://github.com/ES2-UFPI/QuizMania/issues/52) | 10 |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Quiz       | Criar uma nova Pergunta | [#40](https://github.com/ES2-UFPI/QuizMania/issues/40), [#41](https://github.com/ES2-UFPI/QuizMania/issues/41) | 5  |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Quiz       | Deletar uma Pergunta    | [#42](https://github.com/ES2-UFPI/QuizMania/issues/42), [#43](https://github.com/ES2-UFPI/QuizMania/issues/43) | 2  |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Quiz       | Criar um novo Quiz      | [#44](https://github.com/ES2-UFPI/QuizMania/issues/44), [#45](https://github.com/ES2-UFPI/QuizMania/issues/45) | 3  |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Quiz       | Deletar um Quiz         | [#46](https://github.com/ES2-UFPI/QuizMania/issues/46), [#47](https://github.com/ES2-UFPI/QuizMania/issues/47) | 2  |  | <ul><li>[ ] ? </li></ul> |
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
