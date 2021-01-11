@@ -101,7 +101,8 @@ Sistema de Gold| Uso de gold |[#4](https://github.com/ES2-UFPI/QuizMania/issues/
 ## História Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Sistema de Personagem | Personalizar Personagem | [#48](https://github.com/ES2-UFPI/QuizMania/issues/48), [#49](https://github.com/ES2-UFPI/QuizMania/issues/49), [#50](https://github.com/ES2-UFPI/QuizMania/issues/50), [#51](https://github.com/ES2-UFPI/QuizMania/issues/51), [#52](https://github.com/ES2-UFPI/QuizMania/issues/52) | 10 |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Personagem | Exibir Informações do Personagem | [#50](https://github.com/ES2-UFPI/QuizMania/issues/50) | 3 |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Personagem | Comprar & exibit itens cosméticos para o Personagem | [#48](https://github.com/ES2-UFPI/QuizMania/issues/48), [#49](https://github.com/ES2-UFPI/QuizMania/issues/49), [#51](https://github.com/ES2-UFPI/QuizMania/issues/51), [#52](https://github.com/ES2-UFPI/QuizMania/issues/52) | 7 |  | <ul><li>[ ] ? </li></ul> |
 Sistema de Quiz       | Criar uma nova Pergunta | [#40](https://github.com/ES2-UFPI/QuizMania/issues/40), [#41](https://github.com/ES2-UFPI/QuizMania/issues/41) | 5  |  | <ul><li>[ ] ? </li></ul> |
 Sistema de Quiz       | Deletar uma Pergunta    | [#42](https://github.com/ES2-UFPI/QuizMania/issues/42), [#43](https://github.com/ES2-UFPI/QuizMania/issues/43) | 2  |  | <ul><li>[ ] ? </li></ul> |
 Sistema de Quiz       | Criar um novo Quiz      | [#44](https://github.com/ES2-UFPI/QuizMania/issues/44), [#45](https://github.com/ES2-UFPI/QuizMania/issues/45) | 3  |  | <ul><li>[ ] ? </li></ul> |
