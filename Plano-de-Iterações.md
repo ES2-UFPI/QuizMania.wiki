@@ -10,6 +10,7 @@
 | 06/01/2021 | 0.3 | Sprint 1: Review e Retrospective | [Daniel Dantas](https://github.com/DanielDantasL) |
 | 06/01/2021 | 0.4 | Sprint 2: Planejamento | [Daniel Dantas](https://github.com/DanielDantasL) |
 | 19/01/2021 | 0.5 | Sprint 2: Avaliação de Desempenho e Review | [Daniel Dantas](https://github.com/DanielDantasL) |
+| 20/01/2021 | 0.6 | Sprint 2: Sprint Retrospective | [Daniel Dantas](https://github.com/DanielDantasL) |
 
 
 # 1º Iteração
@@ -135,8 +136,16 @@ Sistema de Quiz | Deletar um Quiz | [#46](https://github.com/ES2-UFPI/QuizMania/
 
 ### Problemas
 
-- WIP
+- Pull-requests eventualmente não tinham todos os campos preenchidos, o que pode prejudicar a filtragem;
+- Bugs nas funcionalidades só foram descobertos durante os testes finais;
+- Equipe pequena ainda sobrecarrega o desenvolvimento do Frontend;
+- Faltou uma comunicação mais eficiente do backend informando alterações que quebram a API pública;
+- Resetar o banco de dados na aplicação exige uma reinicialização da aplicação no Azure, o que não é prático.
 
 ### Ações
 
-- WIP
+- Lembrar de cadastras os campos do GitHub nas issues e pull-requests;
+- Implementar testes unitários nas ferramentas de Integração Contínua para verificar a consistência da aplicação durante o desenvolvimento;
+- Continuar direcionando o desenvolvimento das lógicas de negócio para serem tratadas no Backend o máximo possível;
+- Comunicar modificações na API pública do backend para que as alterações necessárias no Frontend sejam feitas;
+- Implementar uma funcionalidade na API do Backend que possa resetar o banco de dados remotamente durante o desenvolvimento.
