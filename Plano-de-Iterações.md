@@ -5,10 +5,11 @@
 # Histórico de revisões deste documento
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
-| 06/12/2020 | 0.1 | Planejamento da 1ª iteração | [Estevam Amorim](https://github.com/EstevamAmorim) |
-| 05/01/2021 | 0.2 | Adição de avaliação do desempenho | [Estevam Amorim](https://github.com/EstevamAmorim) |
-| 06/01/2021 | 0.3 | Sprint Review e Retrospective da 1ª iteração | [Daniel Dantas](https://github.com/DanielDantasL) |
-| 06/01/2021 | 0.4 | Planejamento da 2ª iteração | [Daniel Dantas](https://github.com/DanielDantasL) |
+| 06/12/2020 | 0.1 | Sprint 1: Planejamento | [Estevam Amorim](https://github.com/EstevamAmorim) |
+| 05/01/2021 | 0.2 | Sprint 1: Avaliação de Desempenho | [Estevam Amorim](https://github.com/EstevamAmorim) |
+| 06/01/2021 | 0.3 | Sprint 1: Review e Retrospective | [Daniel Dantas](https://github.com/DanielDantasL) |
+| 06/01/2021 | 0.4 | Sprint 2: Planejamento | [Daniel Dantas](https://github.com/DanielDantasL) |
+| 19/01/2021 | 0.5 | Sprint 2: Avaliação de Desempenho e Review | [Daniel Dantas](https://github.com/DanielDantasL) |
 
 
 # 1º Iteração
@@ -101,29 +102,34 @@ Sistema de Gold| Uso de gold |[#4](https://github.com/ES2-UFPI/QuizMania/issues/
 ## História Planejada do Sprint
 | Casos de Uso | Tarefa | Issues | Pontos | Responsável| Finalizada
 |:---|:---|:---|:--- |:---|:---|
-Sistema de Personagem | Exibir Informações do Personagem | [#50](https://github.com/ES2-UFPI/QuizMania/issues/50) | 3 |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Personagem | Comprar & exibit itens cosméticos para o Personagem | [#48](https://github.com/ES2-UFPI/QuizMania/issues/48), [#49](https://github.com/ES2-UFPI/QuizMania/issues/49), [#51](https://github.com/ES2-UFPI/QuizMania/issues/51), [#52](https://github.com/ES2-UFPI/QuizMania/issues/52) | 7 |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Quiz       | Criar uma nova Pergunta | [#40](https://github.com/ES2-UFPI/QuizMania/issues/40), [#41](https://github.com/ES2-UFPI/QuizMania/issues/41) | 5  |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Quiz       | Deletar uma Pergunta    | [#42](https://github.com/ES2-UFPI/QuizMania/issues/42), [#43](https://github.com/ES2-UFPI/QuizMania/issues/43) | 2  |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Quiz       | Criar um novo Quiz      | [#44](https://github.com/ES2-UFPI/QuizMania/issues/44), [#45](https://github.com/ES2-UFPI/QuizMania/issues/45) | 3  |  | <ul><li>[ ] ? </li></ul> |
-Sistema de Quiz       | Deletar um Quiz         | [#46](https://github.com/ES2-UFPI/QuizMania/issues/46), [#47](https://github.com/ES2-UFPI/QuizMania/issues/47) | 2  |  | <ul><li>[ ] ? </li></ul> |
+Sistema de Personagem | Exibir Informações do Personagem | [#50](https://github.com/ES2-UFPI/QuizMania/issues/50), [#75](https://github.com/ES2-UFPI/QuizMania/issues/75) | 3 | [Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend)) |<ul><li>[x] Sim</li></ul>|
+Sistema de Personagem | Comprar & exibit itens cosméticos para o Personagem | [#48](https://github.com/ES2-UFPI/QuizMania/issues/48), [#49](https://github.com/ES2-UFPI/QuizMania/issues/49), [#51](https://github.com/ES2-UFPI/QuizMania/issues/51), [#52](https://github.com/ES2-UFPI/QuizMania/issues/52), [#73](https://github.com/ES2-UFPI/QuizMania/issues/73), [#77](https://github.com/ES2-UFPI/QuizMania/issues/77), [#81](https://github.com/ES2-UFPI/QuizMania/issues/81) | 7 | [Daniel](https://github.com/DanielDantasL) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend)) |<ul><li>[x] Sim</li></ul>|
+Sistema de Quiz | Criar uma nova Pergunta | [#40](https://github.com/ES2-UFPI/QuizMania/issues/40), [#41](https://github.com/ES2-UFPI/QuizMania/issues/41) | 5  | [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend)) |<ul><li>[x] Sim</li></ul>|
+Sistema de Quiz | Deletar uma Pergunta | [#42](https://github.com/ES2-UFPI/QuizMania/issues/42), [#43](https://github.com/ES2-UFPI/QuizMania/issues/43) | 2  | [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend)) |<ul><li>[x] Sim</li></ul>|
+Sistema de Quiz | Criar um novo Quiz | [#44](https://github.com/ES2-UFPI/QuizMania/issues/44), [#45](https://github.com/ES2-UFPI/QuizMania/issues/45), [#78](https://github.com/ES2-UFPI/QuizMania/issues/78) | 3  |[ Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend)) |<ul><li>[x] Sim</li></ul>|
+Sistema de Quiz | Deletar um Quiz | [#46](https://github.com/ES2-UFPI/QuizMania/issues/46), [#47](https://github.com/ES2-UFPI/QuizMania/issues/47) | 2  | [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend)) |<ul><li>[x] Sim</li></ul>|
 
 ## Avaliação do Desempenho
 | Membro | Desempenho | Avaliação
 |:---|:---|:---|
-|[Carlos Daniel](https://github.com/carlosdac)| | |
-|[Daniel Dantas](https://github.com/DanielDantasL)| | |
-|[Estevam Amorim](https://github.com/EstevamAmorim)| | |
+|[Carlos Daniel](https://github.com/carlosdac)| Executou com êxito as atividades propostas. | 1.0 |
+|[Daniel Dantas](https://github.com/DanielDantasL)| Executou com êxito as atividades propostas. | 1.0 |
+|[Estevam Amorim](https://github.com/EstevamAmorim)| Executou com êxito as atividades propostas.| 1.0 |
 
 ## Sprint Review
 
 ### Planejado
 
-- WIP
+- Sistema de Personagem: Exibir as informações do Personagem na tela principal (HP, Recursos, etc), bem como itens cosméticos que este possua;
+- Sistema de Personagem: O Usuário deve poder adquirir novos itens para o seu Personagem através da loja do jogo, bem como equipa-los, e que estes sejam persistidos no banco de dados;
+- Sistema de Quiz: O Usuário deve poder criar uma nova pergunta com respostas em um quiz do qual sejá proprietário, persistindo-as no banco de dados;
+- Sistema de Quiz: O Usuário deve poder criar um novo quiz com perguntas, persistindo-as no banco de dados;
+- Sistema de Quiz: O Usuário deve poder deletar perguntas de um quiz do qual seja proprietário, excluindo-as também do banco de dados;
+- Sistema de Quiz: O Usuário deve poder deletar um quiz do qual seja proprietário, excluindo-o também do banco de dados.
 
 ### Implementado
 
-- WIP
+- Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 
 ## Sprint Retrospective
 
