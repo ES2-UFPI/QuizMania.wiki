@@ -11,6 +11,7 @@
 | 06/01/2021 | 0.4 | Sprint 2: Planejamento | [Daniel Dantas](https://github.com/DanielDantasL) |
 | 19/01/2021 | 0.5 | Sprint 2: Avaliação de Desempenho e Review | [Daniel Dantas](https://github.com/DanielDantasL) |
 | 20/01/2021 | 0.6 | Sprint 2: Sprint Retrospective | [Daniel Dantas](https://github.com/DanielDantasL) |
+| 20/01/2021 | 0.7 | Sprint 3: Planejamento  | [Carlos Daniel](https://github.com/carlosdac) |
 
 
 # 1º Iteração
@@ -149,3 +150,30 @@ Sistema de Quiz | Deletar um Quiz | [#46](https://github.com/ES2-UFPI/QuizMania/
 - Continuar direcionando o desenvolvimento das lógicas de negócio para serem tratadas no Backend o máximo possível;
 - Comunicar modificações na API pública do backend para que as alterações necessárias no Frontend sejam feitas;
 - Implementar uma funcionalidade na API do Backend que possa resetar o banco de dados remotamente durante o desenvolvimento.
+
+
+# 3º Iteração
+
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 25/01/2021 |
+| Data de Término| 01/02/2021 |
+| Total de Pontos | 14 |
+| Duração | 7 dias |
+| Líder | [Carlos Daniel](https://github.com/carlosdac) |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| Desenvolvedor e Avaliador |[Carlos Daniel](https://github.com/carlosdac)|
+| Desenvolvedor e Avaliador |[Daniel Dantas](https://github.com/DanielDantasL)|
+| Desenvolvedor e Avaliador |[Estevam Amorim](https://github.com/EstevamAmorim)|
+
+## História Planejada do Sprint
+| Casos de Uso     | Tarefa                      | Issues | Pontos | Responsável| Finalizada|
+|:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
+|Sistema de Ranking| Exibir ranking geral        |        |4       |[ Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend)) |           |
+|Sistema de Guildas| Exibir todas as guildas     |        |3       |[ Daniel](https://github.com/DanielDantasL)([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend))|           |
+|Sistema de Guildas| Participar de uma guilda    |        |3       |[Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend))|           |
+|Sistema de Guildas| Exibir ranking de uma guilda|        |4       |[ Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend))|           |
