@@ -13,6 +13,7 @@
 | 19/01/2021 | 0.5 | Sprint 2: Avaliação de Desempenho e Review | [Daniel Dantas](https://github.com/DanielDantasL) |
 | 20/01/2021 | 0.6 | Sprint 2: Sprint Retrospective | [Daniel Dantas](https://github.com/DanielDantasL) |
 | 20/01/2021 | 0.7 | Sprint 3: Planejamento  | [Carlos Daniel](https://github.com/carlosdac) |
+| 31/01/2021 | 0.8 | Sprint 3: Avaliação de Desempenho e Review| [Carlos Daniel](https://github.com/carlosdac) |
 
 
 # 1º Iteração
@@ -174,7 +175,30 @@ Sistema de Quiz | Deletar um Quiz | [#46](https://github.com/ES2-UFPI/QuizMania/
 ## História Planejada do Sprint
 | Casos de Uso     | Tarefa                      | Issues | Pontos | Responsável| Finalizada|
 |:-----------------|:----------------------------|:-------|:------ |:-----------|:----------|
-|Sistema de Ranking| Exibir ranking geral        |[#91](https://github.com/ES2-UFPI/QuizMania/issues/91), [#92](https://github.com/ES2-UFPI/QuizMania/issues/92)|4       |[ Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend)) |           |
-|Sistema de Guildas| Exibir todas as guildas     |[#93](https://github.com/ES2-UFPI/QuizMania/issues/93), [#94](https://github.com/ES2-UFPI/QuizMania/issues/94)|3       |[ Daniel](https://github.com/DanielDantasL)([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend))|           |
-|Sistema de Guildas| Participar de uma guilda    |[#95](https://github.com/ES2-UFPI/QuizMania/issues/95), [#96](https://github.com/ES2-UFPI/QuizMania/issues/96)|3       |[Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend))|           |
-|Sistema de Guildas| Exibir ranking de uma guilda|[#97](https://github.com/ES2-UFPI/QuizMania/issues/97), [#98](https://github.com/ES2-UFPI/QuizMania/issues/98)|4       |[ Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend))|           |
+|Sistema de Ranking| Exibir ranking geral        |[#91](https://github.com/ES2-UFPI/QuizMania/issues/91), [#92](https://github.com/ES2-UFPI/QuizMania/issues/92)|4       |[ Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend)) |<ul><li>[x] Sim</li></ul>|
+|Sistema de Guildas| Exibir todas as guildas     |[#93](https://github.com/ES2-UFPI/QuizMania/issues/93), [#94](https://github.com/ES2-UFPI/QuizMania/issues/94)|3       |[ Daniel](https://github.com/DanielDantasL)([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend))|<ul><li>[x] Sim</li></ul>|
+|Sistema de Guildas| Participar de uma guilda    |[#95](https://github.com/ES2-UFPI/QuizMania/issues/95), [#96](https://github.com/ES2-UFPI/QuizMania/issues/96)|3       |[Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend))|<ul><li>[x] Sim</li></ul>|
+|Sistema de Guildas| Exibir ranking de uma guilda|[#97](https://github.com/ES2-UFPI/QuizMania/issues/97), [#98](https://github.com/ES2-UFPI/QuizMania/issues/98)|4       |[ Daniel](https://github.com/DanielDantasL), [Estevam](https://github.com/EstevamAmorim) ([Backend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3ABackend))<br />[Carlos](https://github.com/carlosdac) ([Frontend](https://github.com/ES2-UFPI/QuizMania/issues?q=is%3Aissue+is%3Aclosed+label%3AFrontend))|<ul><li>[x] Sim</li></ul>|
+
+## Avaliação do Desempenho
+| Membro | Desempenho | Avaliação
+|:---|:---|:---|
+|[Carlos Daniel](https://github.com/carlosdac)| Executou com êxito as atividades propostas. | 1.0 |
+|[Daniel Dantas](https://github.com/DanielDantasL)| Executou com êxito as atividades propostas. | 1.0 |
+|[Estevam Amorim](https://github.com/EstevamAmorim)| Executou com êxito as atividades propostas.| 1.0 |
+
+
+## Sprint Review
+
+### Planejado
+
+- Sistema de Ranking: Exibir um ranking geral com os usuários que possuem mais XP total no aplicativo;
+- Sistema de Guildas: O usuário deve poder visualizar todas as guildas existentes, bem como a guilda na qual ele faz parte;
+- Sistema de Guildas: O Usuário deve poder participar de uma guilda;
+- Sistema de Guildas: O Usuário deve poder visualizar o ranking interno de cada Guilda, tomando como base o XP total de cada participante.
+
+### Implementado
+
+- Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
+
+
