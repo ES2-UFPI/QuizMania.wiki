@@ -215,3 +215,6 @@ Sistema de Quiz | Deletar um Quiz | [#46](https://github.com/ES2-UFPI/QuizMania/
 - Implementar mais testes para cobrir as demais áreas do código existente;
 - Implementar paginação nas APIs pertinentes do Backend;
 - Implementar mocks de logs do Jest para ter execuções limpas das pipelines do Azure DevOps.
+
+## APK da aplicação
+https://expo.io/artifacts/76fb4b6c-2be9-4d42-88b2-f4a9f8125274
