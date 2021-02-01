@@ -14,6 +14,7 @@
 | 20/01/2021 | 0.6 | Sprint 2: Sprint Retrospective | [Daniel Dantas](https://github.com/DanielDantasL) |
 | 20/01/2021 | 0.7 | Sprint 3: Planejamento  | [Carlos Daniel](https://github.com/carlosdac) |
 | 31/01/2021 | 0.8 | Sprint 3: Avaliação de Desempenho e Review| [Carlos Daniel](https://github.com/carlosdac) |
+| 01/02/2021 | 0.9 | Sprint 3: Sprint Retrospective | [Daniel Dantas](https://github.com/DanielDantasL) |
 
 
 # 1º Iteração
@@ -201,4 +202,16 @@ Sistema de Quiz | Deletar um Quiz | [#46](https://github.com/ES2-UFPI/QuizMania/
 
 - Todas as tarefas definidas para essa iteração foram implementadas com sucesso.
 
+## Sprint Retrospective
 
+### Problemas
+
+- Apenas algumas partes do código estão cobertas com unit tests;
+- Algumas API do backend não disponibilizam uma funcionalidade para paginar as respostas, o que pode trazer problemas de performance;
+- A falta de mocks para os logs do Jest no Frontend está gerando Warnings nas execuções do pipeline do Azure DevOps, apesar dos testes estarem rodando normalmente.
+
+### Ações
+
+- Implementar mais testes para cobrir as demais áreas do código existente;
+- Implementar paginação nas APIs pertinentes do Backend;
+- Implementar mocks de logs do Jest para ter execuções limpas das pipelines do Azure DevOps.
